@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DSA Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Campus Life Automation Hub</h1>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="planner.html">Planner</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="notes.html">Notes</a>
+</nav>
+
+<div class="container">
+
+<h2>DSA Expense Tracker (Prefix Sum)</h2>
+
+<input type="number" id="expenseInput" placeholder="Enter Expense">
+
+<button onclick="addExpense()">Add Expense</button>
+
+<hr>
+
+<h3>Daily Expenses</h3>
+
+<div id="list"></div>
+
+<hr>
+
+<h3>Find Total Expense Between Days</h3>
+
+<input type="number" id="l" placeholder="From Day">
+
+<input type="number" id="r" placeholder="To Day">
+
+<button onclick="findTotal()">
+    Calculate
+</button>
+
+<br><br>
+
+<div id="output"></div>
+
+</div>
+
+<script src="expenses.js"></script>
+<footer>
+
+<p>
+
+Campus Life Automation Hub © 2026
+
+</p>
+
+</footer>
+
+</body>
+</html>

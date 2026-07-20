@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Assignment Tracker</h1>
+</header>
+
+<div class="container">
+
+    <h2>Add Assignment</h2>
+
+    <input type="text" id="title" placeholder="Assignment Name">
+
+    <input type="date" id="date">
+
+    <select id="priority">
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+    </select>
+
+    <button onclick="addAssignment()">Add Assignment</button>
+
+    <hr>
+
+    <h2>Your Assignments</h2>
+
+    <div id="assignmentList"></div>
+
+    <br>
+
+    <a href="index.html">
+        <button>Back to Dashboard</button>
+    </a>
+
+</div>
+
+<script src="assignments.js"></script>
+<footer>
+
+<p>
+
+Campus Life Automation Hub © 2026
+
+</p>
+
+</footer>
+
+</body>
+</html>

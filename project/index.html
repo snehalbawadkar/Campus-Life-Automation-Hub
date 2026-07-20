@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Life Automation Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Life Automation Hub</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>
+
+            Welcome Student
+
+        </h2>
+
+        <p>
+
+            Manage Assignments, Attendance, Expenses,
+            Study Planner and Notes from one dashboard.
+
+        </p>
+        <p id="date"></p>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Assignments</h3>
+                <h2 id="assignmentCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <h2 id="attendancePercent">0%</h2>
+            </div>
+
+            <div class="card">
+                <h3>Expenses</h3>
+                <h2 id="expenseTotal">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Notes</h3>
+                <h2 id="noteCount">0</h2>
+            </div>
+
+        </div>
+
+
+
+        <h2>Modules</h2>
+
+        <a href="assignments.html">
+            <button>Assignments</button>
+        </a>
+
+        <a href="attendance.html">
+            <button>Attendance</button>
+        </a>
+
+        <a href="planner.html">
+            <button>Planner</button>
+        </a>
+
+        <a href="expenses.html">
+            <button>Expenses</button>
+        </a>
+
+        <a href="notes.html">
+            <button>Notes</button>
+        </a>
+
+        <div class="reminder">
+            <h2>Today's Reminder</h2>
+
+            <ul>
+                <li>Complete DBMS Assignment</li>
+                <li>Attend Java Practical</li>
+                <li>Study DSA for 2 Hours</li>
+            </ul>
+
+        </div>
+
+    </div>
+    <input type="text" id="search" placeholder="Search Assignment" onkeyup="searchAssignment()">
+
+    <script src="script.js"></script>
+    <footer>
+
+        <p>
+
+            Campus Life Automation Hub © 2026
+
+        </p>
+
+    </footer>
+    <script>
+        window.difyChatbotConfig = {
+            token: '4BwaFkZ09sWCP2Hz',
+            inputs: {
+                // You can define the inputs from the Start node here
+                // key is the variable name
+                // e.g.
+                // name: "NAME"
+            },
+            systemVariables: {
+                // user_id: 'YOU CAN DEFINE USER ID HERE',
+                // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+            },
+            userVariables: {
+                // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+                // name: 'YOU CAN DEFINE USER NAME HERE',
+            },
+        }
+    </script>
+    <script src="https://udify.app/embed.min.js" id="4BwaFkZ09sWCP2Hz" defer>
+    </script>
+    <style>
+        #dify-chatbot-bubble-button {
+            background-color: #1C64F2 !important;
+        }
+
+        #dify-chatbot-bubble-window {
+            width: 24rem !important;
+            height: 40rem !important;
+        }
+    </style>
+
+</body>
+
+</html>

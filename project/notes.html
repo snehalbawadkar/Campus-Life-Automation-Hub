@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Campus Life Automation Hub</h1>
+</header>
+
+<nav class="navbar">
+
+<a href="index.html">Dashboard</a>
+<a href="assignments.html">Assignments</a>
+<a href="attendance.html">Attendance</a>
+<a href="expenses.html">Expenses</a>
+<a href="planner.html">Planner</a>
+<a href="notes.html">Notes</a>
+
+</nav>
+
+<div class="container">
+
+<h2>My Notes</h2>
+
+<input type="text" id="title" placeholder="Note Title">
+
+<br><br>
+
+<textarea id="note" rows="6" cols="50"
+placeholder="Write your note here..."></textarea>
+
+<br><br>
+
+<button onclick="addNote()">
+
+Save Note
+
+</button>
+
+<hr>
+
+<input
+type="text"
+id="search"
+placeholder="Search Notes"
+onkeyup="searchNotes()">
+
+<br><br>
+
+<div id="noteList"></div>
+
+</div>
+
+<script src="notes.js"></script>
+<footer>
+
+<p>
+
+Campus Life Automation Hub © 2026
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

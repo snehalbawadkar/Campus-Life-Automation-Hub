@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Campus Life Automation Hub</h1>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="attendance.html">Attendance</a>
+</nav>
+
+<div class="container">
+
+    <h2>Attendance Tracker</h2>
+
+    <input type="text" id="subject" placeholder="Enter Subject">
+
+    <select id="status">
+        <option>Present</option>
+        <option>Absent</option>
+    </select>
+
+    <button onclick="addAttendance()">Save</button>
+
+    <h3>Your Attendance</h3>
+
+    <div id="attendanceList"></div>
+
+    <h3 id="percentage"></h3>
+
+</div>
+
+<script src="attendance.js"></script>
+<footer>
+
+<p>
+
+Campus Life Automation Hub © 2026
+
+</p>
+
+</footer>
+
+</body>
+</html>

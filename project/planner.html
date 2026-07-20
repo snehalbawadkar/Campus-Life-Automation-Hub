@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Campus Life Automation Hub</h1>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Dashboard</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="planner.html">Planner</a>
+</nav>
+
+<div class="container">
+
+    <h2>Study Planner</h2>
+
+    <input type="text" id="task" placeholder="Study Topic">
+
+    <input type="date" id="studyDate">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <hr>
+
+    <div id="taskList"></div>
+
+</div>
+
+<script src="planner.js"></script>
+<footer>
+
+<p>
+
+Campus Life Automation Hub © 2026
+
+</p>
+
+</footer>
+
+</body>
+</html>
