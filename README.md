@@ -1,2 +1,4 @@
 # Campus-Life-Automation-Hub
 ampus Life Automation Hub is a student productivity web application built using HTML, CSS, JavaScript, Local Storage, DSA concepts, and Dify AI. It helps students manage assignments, attendance, expenses, study planning, and notes while providing AI-powered assistance for better organization and productivity.
+
+Campus Life Automation Hub is a web-based student productivity platform developed using HTML, CSS, JavaScript, Local Storage, and Dify AI. The application helps students efficiently manage assignments, attendance, expenses, study plans, and notes in one place. It also integrates an AI assistant using Dify to provide personalized study guidance, productivity tips, and academic support. The project demonstrates the practical use of web development, automation, AI integration, and Data Structures & Algorithms (DSA) to solve real-world student productivity challenges.
